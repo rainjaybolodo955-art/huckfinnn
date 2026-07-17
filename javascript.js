@@ -3,7 +3,7 @@ const locationsData = [
     {
         title: "1. Pike County, MO",
         region: "Missouri",
-        image: "https://images.unsplash.com/photo-1541963463532-d68292c34b19?auto=format&fit=crop&w=800&q=80",
+        image: "img/pike.jpg",
         narration: [
             "Huck's journey begins in this quiet fictional river town, modeled closely on Mark Twain's childhood town, Hannibal.",
             "The Widow Douglas and Miss Watson endeavor to educate Huck and 'sivilize' him through religion and school.",
@@ -17,7 +17,7 @@ const locationsData = [
     {
         title: "2. St. Petersburg",
         region: "Illinois Shore",
-        image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80",
+        image: "img/peter.jpg",
         narration: [
             "Huck's abusive, alcoholic father, Pap, kidnaps him and locks him inside an isolated cabin in the dense woods.",
             "Pap violently rants against government, education, and black people while physically threatening Huck.",
@@ -31,7 +31,7 @@ const locationsData = [
     {
         title: "3. Jackson's Island",
         region: "Mid-River Hideout",
-        image: "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80",
+        image: "img/jack.jpg",
         narration: [
             "Huck hides out on this uninhabited, wooded island where he unexpectedly crosses paths with Jim.",
             "Jim explains he fled when he learned Miss Watson planned to sell him south to New Orleans for $800.",
@@ -45,7 +45,7 @@ const locationsData = [
     {
         title: "4. Cairo, IL",
         region: "Wrecked Steamboat",
-        image: "https://images.unsplash.com/photo-1501446529957-6226bd447c46?auto=format&fit=crop&w=800&q=80",
+        image: "img/cairo.jpg",
         narration: [
             "During a fierce storm, Huck and Jim encounter a grounded, rotting steamship called the Walter Scott.",
             "Inside, Huck overhears a band of ruthless robbers plotting to execute one of their own partners.",
@@ -59,7 +59,7 @@ const locationsData = [
     {
         title: "5. Grangerford Farm",
         region: "The Missed Junction",
-        image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+        image: "img/farm.jpg",
         narration: [
             "This critical port marks the confluence where the Ohio River meets the muddy Mississippi.",
             "Under cover of a heavy fog, Huck and Jim lose track of their bearings and drift past the town in the night.",
@@ -73,7 +73,7 @@ const locationsData = [
     {
         title: "6. Pokeville Camp",
         region: "Kentucky Shore",
-        image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80",
+        image: "img/farms.jpg",
         narration: [
             "After a steamboat crashes into their raft, Huck climbs ashore and is taken in by the wealthy, aristocratic Grangerfords.",
             "He learns they are locked in a pointless, generational blood feud with the neighboring Shepherdson family.",
@@ -87,7 +87,7 @@ const locationsData = [
     {
         title: "7. Bricksville, AR",
         region: "Religious Revival",
-        image: "https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=800&q=80",
+        image: "img/town.jpg",
         narration: [
             "Huck and Jim take on two fleeing con-men, who claim to be a 'Duke' and the rightful 'King of France'.",
             "At a rowdy religious camp meeting, the King scams the emotional crowd out of over $80 by pretending to be a reformed pirate.",
@@ -101,7 +101,7 @@ const locationsData = [
     {
         title: "8. Wilks Estate",
         region: "Arkansas Shore",
-        image: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80",
+        image: "img/estate.jpg",
         narration: [
             "A run-down, muddy river town where Huck witnesses a cold-blooded murder when Colonel Sherburn shoots the harmless drunk, Boggs.",
             "A lawless lynch mob swarms Sherburn’s house, but he easily disperses them by mocking their cowardice from his porch.",
@@ -115,7 +115,7 @@ const locationsData = [
     {
         title: "9. Pikesville (Phelps Farm)",
         region: "The Inheritance Scam",
-        image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+        image: "img/pike.jpg",
         narration: [
             "The Duke and King pretend to be the British brothers of the late Peter Wilks to steal his family's inheritance.",
             "Huck grows fond of the orphaned Wilks daughters and decides he cannot let the con-men ruin their lives.",
@@ -130,7 +130,7 @@ const locationsData = [
     title: "The Mississippi River",
     region: "United States Waterway",
     // Replace this URL with your preferred choice from above!
-    image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+    image: "img/river.jpg",
     narration: [
         "The grand, winding river is the physical highway and symbolic backbone of the entire novel.",
         "It is on the waters of the Mississippi that Huck and Jim build their raft, seeking an escape from their respective cages.",
