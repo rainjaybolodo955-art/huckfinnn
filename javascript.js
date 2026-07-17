@@ -17,7 +17,7 @@ const locationsData = [
     {
         title: "2. St. Petersburg",
         region: "Illinois Shore",
-        image: "img/peter.jpg",
+        image: "img/peter.webp",
         narration: [
             "Huck's abusive, alcoholic father, Pap, kidnaps him and locks him inside an isolated cabin in the dense woods.",
             "Pap violently rants against government, education, and black people while physically threatening Huck.",
